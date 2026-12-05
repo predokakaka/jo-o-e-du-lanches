@@ -1,0 +1,1 @@
+import{u as o,j as n,E as e,B as t}from"./index-D-h8zh8R.js";function i(){return o("Página não encontrada"),n.jsx("div",{className:"container page",children:n.jsx(e,{title:"Página não encontrada",action:n.jsx(t,{to:"/",children:"Ir para o início"}),children:"O endereço que você abriu não existe ou foi movido."})})}export{i as default};

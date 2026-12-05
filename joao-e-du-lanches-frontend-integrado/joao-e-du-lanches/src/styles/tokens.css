@@ -1,0 +1,32 @@
+:root {
+  /* Marca */
+  --red-900: #5e1111;
+  --red-800: #741717;
+  --red-700: #8f1d1d;
+  --red-600: #a82424;
+  --yellow: #f2b705;
+  --yellow-600: #d9a200;
+
+  /* Grafite e papel */
+  --graphite-950: #151517;
+  --graphite-900: #1d1d20;
+  --graphite-800: #29292d;
+  --graphite-600: #4a4a50;
+  --graphite-400: #77777e;
+  --paper: #ecebe8;
+  --paper-2: #e1dfda;
+  --paper-3: #d3d0ca;
+  --white: #f8f7f5;
+
+  --font-display: "Anton", "Impact", "Haettenschweiler", sans-serif;
+  --font-body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --radius: 3px;
+  --gutter: 16px;
+  --max: 1120px;
+  --header-h: 64px;
+}
+
+@media (min-width: 720px) {
+  :root { --gutter: 28px; --header-h: 72px; }
+}
